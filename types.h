@@ -11,6 +11,11 @@ typedef enum{
 } Status;
 
 typedef enum{
+    d_failure,
+    d_success
+} DStatus;
+
+typedef enum{
     e_encode,
     e_decode,
     e_unsupported
