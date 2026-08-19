@@ -1,10 +1,10 @@
 # Image-Steganography (LSB Technique)
 
-A command-line tool that hides a secret text file inside a 24-bit BMP image
+A command line tool that hides a secret text file inside a 24-bit BMP image
 by encoding its bits into the **Least Significant Bit (LSB)** of each pixel
 byte. The image looks visually identical, but silently carries hidden data.
 
-![Calculator demo](assets/beautiful.png)
+![Image](assets/beautiful.png)
 
 ## How it works
 
